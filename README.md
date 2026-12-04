@@ -16,8 +16,8 @@ workspace. Telegram cannot start or control native agent sessions.
 Clone this repository, then clone each component into its matching child folder (web access requires the private repository):
 
 ```sh
-git clone git@github.com:RoTorEx/remote-vibecoding-old.git remote-vibecoding
-cd remote-vibecoding
+git clone git@github.com:RoTorEx/remote-vibecoding-old.git
+cd remote-vibecoding-old
 git clone git@github.com:RoTorEx/personal-notifier.git /path/to/personal/projects/home/personal-notifier
 git clone git@github.com:RoTorEx/vibecoding-core.git
 git clone git@github.com:RoTorEx/web-vibecoding.git
